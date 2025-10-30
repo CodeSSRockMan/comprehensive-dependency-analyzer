@@ -1,0 +1,12 @@
+# Core dependencies (REQUIRED for full functionality)
+matplotlib>=3.0.0    # For visualization charts and graphs
+networkx>=2.0        # For dependency network analysis
+
+# Optional: For enhanced output formatting  
+colorama>=0.4.0      # For colored terminal output
+tabulate>=0.8.0      # For formatted table output
+
+# Optional: For advanced features
+pyyaml>=5.0.0        # For YAML configuration files
+click>=7.0.0         # For advanced CLI interfaces
+numpy>=1.18.0        # For advanced statistical analysis
